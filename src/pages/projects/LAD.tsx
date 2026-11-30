@@ -1,13 +1,16 @@
 import { Link } from "react-router-dom";
 import ProjectDocuments, { ProjectDocument } from "@/components/ProjectDocuments";
 
-// Add the L.A.D. paper here once it is in public/images/LAD/, e.g.:
-// {
-//   title: "L.A.D: A Visual ROS 2 and Nav2 Platform for Learning, Prototyping, and Reproducing Autonomous Vehicle Software Architectures",
-//   type: "Research paper · 2026",
-//   src: "/images/LAD/LAD_paper.pdf",
-// },
-const documents: ProjectDocument[] = [];
+const documents: ProjectDocument[] = [
+  {
+    title:
+      "L.A.D: A Visual ROS 2 and Nav2 Platform for Learning, Prototyping, and Reproducing Autonomous Vehicle Software Architectures",
+    type: "Research paper · 2026",
+    description:
+      "Open-source browser-based platform for composing, executing, and evaluating ROS 2 and Nav2 autonomous vehicle architectures from typed visual blocks, with a Lanelet2 simulator and a containerized runtime that deploys the same canvas on a physical Quanser QCar 2.",
+    src: "/images/LAD/LAD_paper.pdf",
+  },
+];
 
 const LAD = () => {
   const technologies = [
