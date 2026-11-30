@@ -43,7 +43,7 @@ const EnaexRobotics = () => {
 
         {/* Hero image */}
         <img
-          src="/images/enaex-hero.jpeg"
+          src="/images/Enaex-Robotics/enaex-hero.jpeg"
           alt="Enaex robotic system operating in a mining environment"
           className="w-full max-h-[520px] object-cover rounded-lg mb-16"
         />
@@ -94,7 +94,7 @@ const EnaexRobotics = () => {
             {/* Open Pit */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/open-pit-robot.jpeg"
+                src="/images/Enaex-Robotics/open-pit-robot.jpeg"
                 alt="Open-pit autonomous robotic platform"
                 className="w-full h-64 object-cover"
               />
@@ -119,7 +119,7 @@ const EnaexRobotics = () => {
             {/* Underground */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/field-operation-2.jpeg"
+                src="/images/Enaex-Robotics/field-operation-2.jpeg"
                 alt="Underground robotic platform"
                 className="w-full h-64 object-cover"
               />
@@ -239,6 +239,49 @@ const EnaexRobotics = () => {
           </div>
         </section>
 
+        {/* Vehicle layout drawing */}
+        <section className="mb-16">
+          <h2 className="text-3xl font-bold mb-8">
+            <span className="text-accent">//</span> Vehicle Layout
+          </h2>
+
+          <img
+            src="/images/Enaex-Robotics/Pasted image.png"
+            alt="General layout views of the robotic platform"
+            className="rounded-lg w-full bg-white object-contain"
+          />
+        </section>
+
+        {/* Hands-on field and workshop work */}
+        <section className="mb-16">
+          <h2 className="text-3xl font-bold mb-8">
+            <span className="text-accent">//</span> In the Workshop & Field
+          </h2>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+            {[
+              ["WhatsApp Image 2026-11-29 at 13.47.31(9).jpeg", "Robotic platforms in the workshop", "col-span-2 md:col-span-3 aspect-[4/3] md:aspect-[16/9]"],
+              ["WhatsApp Image 2026-11-29 at 13.47.31(8).jpeg", "Wiring control electronics"],
+              ["WhatsApp Image 2026-11-29 at 13.47.31.jpeg", "Onboard electrical cabinet"],
+              ["WhatsApp Image 2026-11-29 at 13.47.31(1).jpeg", "Loading mechanism close-up"],
+              ["WhatsApp Image 2026-11-29 at 13.47.31(2).jpeg", "Working on the vehicle systems"],
+              ["WhatsApp Image 2026-11-29 at 13.47.31(4).jpeg", "Integrating the loading system"],
+              ["WhatsApp Image 2026-11-29 at 13.47.31(7).jpeg", "Testing the boom in the workshop"],
+              ["WhatsApp Image 2026-11-29 at 13.47.31(5).jpeg", "Hardware integration with the team"],
+              ["WhatsApp Image 2026-11-29 at 13.47.31(3).jpeg", "Robotic platform during assembly"],
+              ["MaxonConectado1.jpeg", "Motor controller connected for testing"],
+            ].map(([file, alt, extra]) => (
+              <img
+                key={file}
+                src={`/images/Enaex-Robotics/${file}`}
+                alt={alt}
+                loading="lazy"
+                className={`rounded-lg w-full object-cover ${extra ?? "aspect-[3/4]"}`}
+              />
+            ))}
+          </div>
+        </section>
+
         {/* Gallery */}
         <section>
           <h2 className="text-3xl font-bold mb-8">
@@ -248,25 +291,25 @@ const EnaexRobotics = () => {
           <div className="grid md:grid-cols-2 gap-6">
 
             <img
-              src="/images/field-operation-1.jpeg"
+              src="/images/Enaex-Robotics/field-operation-1.jpeg"
               alt="Field operation with Enaex robotic platform"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/underground-robot.jpeg"
+              src="/images/Enaex-Robotics/underground-robot.jpeg"
               alt="Robotic system during mining field testing"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/navigation-system.jpeg"
+              src="/images/Enaex-Robotics/navigation-system.jpeg"
               alt="Autonomous navigation system"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/underground-operation.jpeg"
+              src="/images/Enaex-Robotics/underground-operation.jpeg"
               alt="Underground robotic operation"
               className="rounded-lg w-full h-80 object-cover"
             />

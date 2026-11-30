@@ -1,4 +1,40 @@
 import { Link } from "react-router-dom";
+import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
+
+const moreGallery: GalleryImage[] = [
+  {
+    "src": "/images/Mariscope/1.jpeg",
+    "caption": "ROV electronics housing during maintenance"
+  },
+  {
+    "src": "/images/Mariscope/WhatsApp Image 2026-09-10 at 22.24.54 (1).jpeg",
+    "caption": "ROV electronics stack"
+  },
+  {
+    "src": "/images/Mariscope/WhatsApp Image 2026-09-10 at 22.24.53 (3).jpeg",
+    "caption": "Opening a sealed electronics canister"
+  },
+  {
+    "src": "/images/Mariscope/WhatsApp Image 2026-09-10 at 22.24.53 (5).jpeg",
+    "caption": "Bench-testing electronics"
+  },
+  {
+    "src": "/images/Mariscope/WhatsApp Image 2026-09-10 at 22.24.53.jpeg",
+    "caption": "ROV thruster frame"
+  },
+  {
+    "src": "/images/Mariscope/WhatsApp Image 2026-09-10 at 22.24.53 (4).jpeg",
+    "caption": "Testing the ROV with the team"
+  },
+  {
+    "src": "/images/Mariscope/WhatsApp Image 2026-09-10 at 22.24.53 (6).jpeg",
+    "caption": "ROV ready for deployment"
+  },
+  {
+    "src": "/images/Mariscope/WhatsApp Image 2026-09-11 at 07.11.08.jpeg",
+    "caption": "ROV surface test"
+  }
+];
 
 const Mariscope = () => {
   const technologies = [
@@ -43,7 +79,7 @@ const Mariscope = () => {
 
         {/* Hero */}
         <img
-          src="/images/mariscope-hero.jpeg"
+          src="/images/Mariscope/mariscope-hero.jpeg"
           alt="ROV deployment during underwater inspection operations in Patagonia"
           className="w-full max-h-[520px] object-cover rounded-lg mb-16"
         />
@@ -94,7 +130,7 @@ const Mariscope = () => {
             {/* Reliability */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/rov-maintenance.jpeg"
+                src="/images/Mariscope/rov-maintenance.jpeg"
                 alt="ROV maintenance and electronics troubleshooting"
                 className="w-full h-64 object-cover"
               />
@@ -119,7 +155,7 @@ const Mariscope = () => {
             {/* Field operations */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/field-deployment.jpeg"
+                src="/images/Mariscope/field-deployment.jpeg"
                 alt="ROV deployment from vessel in Patagonia"
                 className="w-full h-64 object-cover"
               />
@@ -255,7 +291,7 @@ const Mariscope = () => {
             </div>
 
             <img
-              src="/images/patagonia-operation.jpeg"
+              src="/images/Mariscope/patagonia-operation.jpeg"
               alt="ROV inspection campaign in the Strait of Magellan"
               className="rounded-lg w-full"
             />
@@ -307,6 +343,8 @@ const Mariscope = () => {
           </div>
         </section>
 
+        <PhotoGallery title="Maintenance & Testing" images={moreGallery} />
+
         {/* Technologies */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">
@@ -334,25 +372,25 @@ const Mariscope = () => {
           <div className="grid md:grid-cols-2 gap-6">
 
             <img
-              src="/images/rov.jpeg"
+              src="/images/Mariscope/rov.jpeg"
               alt="Remotely Operated Vehicle"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/deployment.jpeg"
+              src="/images/Mariscope/deployment.jpeg"
               alt="ROV deployment from inspection vessel"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/underwater-inspection.jpeg"
+              src="/images/Mariscope/underwater-inspection.jpeg"
               alt="Underwater structural inspection"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images//patagonia.jpeg"
+              src="/images/Mariscope/patagonia.jpeg"
               alt="Inspection operations in Patagonia"
               className="rounded-lg w-full h-80 object-cover"
             />

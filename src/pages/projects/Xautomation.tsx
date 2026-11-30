@@ -1,4 +1,69 @@
 import { Link } from "react-router-dom";
+import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
+
+const pcbGallery: GalleryImage[] = [
+  {
+    "src": "/images/2xAutomation/pcb-hero1.jpeg",
+    "caption": "RTD milk tank sensor — 3D render",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/pcb-hero2.jpeg",
+    "caption": "RTD milk tank sensor 2.0 — PCB layout",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/pcb2.jpeg",
+    "caption": "LUCA presence sensor — 3D render",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/pcb1.jpeg",
+    "caption": "LUCA presence sensor — PCB layout",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/pcb3.jpeg",
+    "caption": "Multilayer PCB routing",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/components2.png",
+    "caption": "Component placement and connectors",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/comparison1.png",
+    "caption": "Layout vs. assembled board comparison",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/fab1.png",
+    "caption": "Manufacturing file verification",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/scheme4.png",
+    "caption": "Schematic — communication interface",
+    "kind": "figure"
+  }
+];
+import ProjectDocuments, { ProjectDocument } from "@/components/ProjectDocuments";
+
+const documents: ProjectDocument[] = [
+  {
+    title: "Diseño de Detector de Humanos para Baños Públicos",
+    type: "Engineering thesis · PUC Chile · 2024",
+    description:
+      "Thesis for the degree of Ingeniero Civil Electricista (Pontificia Universidad Católica de Chile), advised by Prof. David Acuña Ureta.",
+    src: "/images/2xAutomation/InformeTituloMarioFlores.pdf",
+  },
+  {
+    title: "Diseño Sistema Detector de Presencia Humana para Baños Públicos",
+    type: "Thesis defense slides · 2024",
+    src: "/images/2xAutomation/Presentacion_TT.pdf",
+  },
+];
 
 const Xautomation = () => {
   const technologies = [
@@ -45,7 +110,7 @@ const Xautomation = () => {
 
         {/* Hero */}
         <img
-          src="/images/pcb-hero3.jpeg"
+          src="/images/2xAutomation/pcb-hero3.jpeg"
           alt="Custom PCB developed using Altium Designer"
           className="w-full max-h-[520px] object-cover rounded-lg mb-16"
         />
@@ -98,7 +163,7 @@ const Xautomation = () => {
             {/* Schematic */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/schematic.png"
+                src="/images/2xAutomation/schematic.png"
                 alt="Electronic schematic design"
                 className="w-full h-64 object-cover"
               />
@@ -124,7 +189,7 @@ const Xautomation = () => {
             {/* PCB */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/pcb-layout.png"
+                src="/images/2xAutomation/pcb-layout.png"
                 alt="PCB routing in Altium Designer"
                 className="w-full h-64 object-cover"
               />
@@ -150,7 +215,7 @@ const Xautomation = () => {
             {/* Interfaces */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/scheme3.png"
+                src="/images/2xAutomation/scheme3.png"
                 alt="Communication and external interfaces on PCB"
                 className="w-full h-64 object-cover"
               />
@@ -175,7 +240,7 @@ const Xautomation = () => {
             {/* Manufacturing */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/fab2.png"
+                src="/images/2xAutomation/fab2.png"
                 alt="PCB manufacturing documentation"
                 className="w-full h-64 object-cover"
               />
@@ -300,6 +365,11 @@ const Xautomation = () => {
           </div>
         </section>
 
+        {/* Papers */}
+        <ProjectDocuments documents={documents} />
+
+        <PhotoGallery title="More Boards & Design Work" images={pcbGallery} />
+
         {/* Technologies */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">
@@ -327,25 +397,25 @@ const Xautomation = () => {
           <div className="grid md:grid-cols-2 gap-6">
 
             <img
-              src="/images/scheme2.png"
+              src="/images/2xAutomation/scheme2.png"
               alt="Electronic schematic development"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/components1.png"
+              src="/images/2xAutomation/components1.png"
               alt="PCB routing and component placement"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/pcb5.jpeg"
+              src="/images/2xAutomation/pcb5.jpeg"
               alt="3D PCB visualization"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/pcb6.jpeg"
+              src="/images/2xAutomation/pcb6.jpeg"
               alt="Manufactured and assembled PCB"
               className="rounded-lg w-full h-80 object-cover"
             />

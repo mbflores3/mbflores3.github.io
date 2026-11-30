@@ -1,4 +1,197 @@
 import { Link } from "react-router-dom";
+import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
+
+const teamGallery: GalleryImage[] = [
+  {
+    "src": "/images/Robot-X/web/DSC05033.jpg",
+    "caption": "Team preparing the vehicles"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05051.jpg",
+    "caption": "Configuring the onboard software"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05093.jpg",
+    "caption": "Wiring the BlueROV tether"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05095.jpg",
+    "caption": "Prototyping electronics on a breadboard"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05096.jpg",
+    "caption": "BlueROV and control software"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05104.jpg",
+    "caption": "Debugging with the team"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05105.jpg",
+    "caption": "Integration session"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05107.jpg",
+    "caption": "BlueROV setup"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05141.jpg",
+    "caption": "Team integration workspace"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05145.jpg",
+    "caption": "Bench power supply and test circuit"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05200.jpg",
+    "caption": "Monitoring a test run"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05245.jpg",
+    "caption": "Team during pool testing"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05246.jpg",
+    "caption": "Team during pool testing"
+  }
+];
+
+const waterGallery: GalleryImage[] = [
+  {
+    "src": "/images/Robot-X/web/DSC05209.jpg",
+    "caption": "Deploying the BlueROV"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05236.jpg",
+    "caption": "BlueROV in the pool"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05243.jpg",
+    "caption": "BlueROV in the pool"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05280.jpg",
+    "caption": "WAM-V surface vehicle"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06257.jpg",
+    "caption": "Pool test session"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06262.jpg",
+    "caption": "Operating from the control station"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06265.jpg",
+    "caption": "BlueROV underwater run"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06281.jpg",
+    "caption": "Team test station"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06289.jpg",
+    "caption": "Test station by the pool"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06358.jpg",
+    "caption": "Launching the BlueROV"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06363.jpg",
+    "caption": "Tether handling"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06384.jpg",
+    "caption": "Launching the BlueROV"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06386.jpg",
+    "caption": "BlueROV diving"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06387.jpg",
+    "caption": "BlueROV and surface vehicle"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06406.jpg",
+    "caption": "BlueROV surfacing"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06414.jpg",
+    "caption": "BlueROV underwater"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC06415.jpg",
+    "caption": "BlueROV underwater"
+  }
+];
+
+const uavGallery: GalleryImage[] = [
+  {
+    "src": "/images/Robot-X/web/DSC05329.jpg",
+    "caption": "UAV flight test"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05330.jpg",
+    "caption": "UAV flight test"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05336.jpg",
+    "caption": "UAV in flight"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05338.jpg",
+    "caption": "UAV in flight"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05352.jpg",
+    "caption": "UAV takeoff from the landing pad"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05367.jpg",
+    "caption": "UAV flight test"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05409.jpg",
+    "caption": "Team Caleuche aerial, surface, and underwater fleet"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05420.jpg",
+    "caption": "BlueROV and UAV"
+  },
+  {
+    "src": "/images/Robot-X/web/DSC05422.jpg",
+    "caption": "Team UAV"
+  }
+];
+
+const simGallery: GalleryImage[] = [
+  {
+    "src": "/images/Robot-X/Screenshot from 2026-06-10 22-47-04.png",
+    "caption": "Simulated maritime environment"
+  },
+  {
+    "src": "/images/Robot-X/Screenshot from 2026-06-10 22-47-20.png",
+    "caption": "Vehicle in the simulated lake"
+  },
+  {
+    "src": "/images/Robot-X/Screenshot from 2026-06-10 22-47-57.png",
+    "caption": "Simulation with controller output"
+  },
+  {
+    "src": "/images/Robot-X/Screenshot from 2026-06-10 22-48-13.png",
+    "caption": "Simulation with controller output"
+  },
+  {
+    "src": "/images/Robot-X/Screenshot from 2026-06-10 22-49-03.png",
+    "caption": "Underwater simulation"
+  },
+  {
+    "src": "/images/Robot-X/Screenshot from 2026-06-10 22-49-18.png",
+    "caption": "Underwater simulation"
+  }
+];
 
 const RobotX = () => {
   const technologies = [
@@ -46,7 +239,7 @@ const RobotX = () => {
 
         {/* Hero */}
         <img
-          src="/images/Caleuche1.png"
+          src="/images/Robot-X/Caleuche1.png"
           alt="Team Caleuche robotic platforms for Maritime RobotX"
           className="w-full max-h-[520px] object-cover rounded-lg mb-16"
         />
@@ -139,7 +332,7 @@ const RobotX = () => {
             </div>
 
             <img
-              src="/images/research-uav.jpeg"
+              src="/images/Robot-X/research-uav.jpeg"
               alt="UAV used for undergraduate precision landing research"
               className="rounded-lg w-full"
             />
@@ -150,13 +343,13 @@ const RobotX = () => {
           <div className="grid md:grid-cols-2 gap-6 mt-8">
 
             <img
-              src="/images/research-uav-build.jpeg"
+              src="/images/Robot-X/research-uav-build.jpeg"
               alt="Experimental UAV platform development"
               className="rounded-lg w-full h-72 object-cover"
             />
 
             <img
-              src="/images/opencv-landing1.jpeg"
+              src="/images/Robot-X/opencv-landing1.jpeg"
               alt="OpenCV target detection for UAV precision landing"
               className="rounded-lg w-full h-72 object-cover"
             />
@@ -197,7 +390,7 @@ const RobotX = () => {
             {/* UAV */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/Caleuche2.png"
+                src="/images/Robot-X/Caleuche2.png"
                 alt="Custom UAV developed for Maritime RobotX"
                 className="w-full h-64 object-cover"
               />
@@ -222,7 +415,7 @@ const RobotX = () => {
             {/* BlueROV */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/bluerov.jpeg"
+                src="/images/Robot-X/bluerov.jpeg"
                 alt="BlueROV underwater robotic platform"
                 className="w-full h-64 object-cover"
               />
@@ -343,6 +536,14 @@ const RobotX = () => {
           </div>
         </section>
 
+        <PhotoGallery title="Team & Integration" images={teamGallery} intro="Preparing the vehicles with Team Caleuche UC." />
+
+        <PhotoGallery title="Pool Testing" images={waterGallery} intro="BlueROV and WAM-V trials in the water." />
+
+        <PhotoGallery title="UAV Flight Tests" images={uavGallery} intro="Field flights of the team's UAV and the full multi-platform fleet." />
+
+        <PhotoGallery title="Simulation" images={simGallery} intro="Gazebo simulation of the maritime environment." />
+
         {/* Technologies */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">
@@ -370,25 +571,25 @@ const RobotX = () => {
           <div className="grid md:grid-cols-2 gap-6">
 
             <img
-              src="/images/opencv-landing.png"
+              src="/images/Robot-X/opencv-landing.png"
               alt="UAV precision landing development"
               className="rounded-lg w-full h-80 object-cover"
             />
             
             <img
-              src="/images/Caleuche4.png"
+              src="/images/Robot-X/Caleuche4.png"
               alt="UAV set up befor comp"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/Caleuche3.png"
+              src="/images/Robot-X/Caleuche3.png"
               alt="UAV operating together with the WAM-V"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/bluerov-simulation.png"
+              src="/images/Robot-X/bluerov-simulation.png"
               alt="BlueROV control development and simulation"
               className="rounded-lg w-full h-80 object-cover"
             />

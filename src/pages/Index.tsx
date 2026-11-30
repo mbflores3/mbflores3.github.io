@@ -87,7 +87,7 @@ const featuredWork = [
     description:
       "Development of autonomous and semi-autonomous robotic systems for open-pit and underground explosive-loading operations, including navigation, sensing, industrial communications, and field deployment.",
     tech: ["ROS", "GNSS", "LiDAR", "PLC"],
-    image: "/images/enaex-hero.jpeg",
+    image: "/images/Enaex-Robotics/enaex-hero.jpeg",
     url: "/projects/enaexrobotics",
   },
 
@@ -99,7 +99,7 @@ const featuredWork = [
     description:
       "Development of a LiDAR-equipped UAV research platform and ROS 2/Gazebo simulation for learning- and model-based autonomous navigation under uncertain environments.",
     tech: ["ROS 2", "PX4", "LiDAR", "NMPC"],
-    image: "/images/spaegrou-hero.png",
+    image: "/images/SPAE-Group/spaegrou-hero.png",
     url: "/projects/spaegroup",
   },
 
@@ -111,7 +111,7 @@ const featuredWork = [
     description:
       "Research on tree crown detection and instance segmentation from UAV imagery through dataset creation, pretrained-model benchmarking, fine-tuning, and synthetic-label training.",
     tech: ["Python", "PyTorch", "UAV Imagery", "QGIS"],
-    image: "/images/TarLab-Hero2.png",
+    image: "/images/TarLab/TarLab-Hero2.png",
     url: "/projects/tarlab",
   },
 
@@ -123,7 +123,7 @@ const featuredWork = [
     description:
       "Research on autonomous vehicle software architectures and visual programming through L.A.D., a ROS 2 and Nav2 platform for learning, prototyping, and reproducing autonomous vehicle systems.",
     tech: ["ROS 2", "Nav2", "React", "Autonomous Vehicles"],
-    image: "/images/SimLAD.png",
+    image: "/images/LAD/SimLAD.png",
     url: "/projects/uai",
   },
 
@@ -135,7 +135,7 @@ const featuredWork = [
     description:
       "Designed custom electronic systems and PCBs from customer requirements through schematic design, PCB routing, communication interfaces, manufacturing verification, and production release.",
     tech: ["Altium", "PCB Design", "RS-485", "Ethernet"],
-    image: "/images/pcb-hero3.jpeg",
+    image: "/images/2xAutomation/pcb-hero3.jpeg",
     url: "/projects/xautomation",
   },
 
@@ -147,7 +147,7 @@ const featuredWork = [
     description:
       "Development of aerial, surface, and underwater robotic systems for the international Maritime RobotX competition, including UAV precision landing and BlueROV motion control.",
     tech: ["ROS", "OpenCV", "UAV", "BlueROV"],
-    image: "/images/Caleuche1.png",
+    image: "/images/Robot-X/Caleuche1.png",
     url: "/projects/robotx",
   },
 
@@ -159,7 +159,7 @@ const featuredWork = [
     description:
       "Maintenance, troubleshooting, and field deployment of tethered ROV systems for structural underwater inspections across the Strait of Magellan and Patagonian fjords.",
     tech: ["ROV", "RS-485", "Electronics", "Field Operations"],
-    image: "/images/mariscope-hero.jpeg",
+    image: "/images/Mariscope/mariscope-hero.jpeg",
     url: "/projects/mariscope",
   },
 
@@ -171,7 +171,7 @@ const featuredWork = [
     description:
       "Undergraduate research with Prof. Giancarlo Troni on autonomous UAV precision landing using Python, ROS, OpenCV, and a custom-built multirotor platform.",
     tech: ["Python", "ROS", "OpenCV", "UAV"],
-    image: "/images/opencv-landing2.png",
+    image: "/images/Robot-X/opencv-landing2.png",
     url: "/projects/robotx",
   },
 ];
@@ -204,7 +204,7 @@ const Index = () => {
               <Avatar className="w-full h-full terminal-border bg-card flex items-center justify-center glow-primary">
 
                 <AvatarImage
-                  src="/images/profile.jpeg"
+                  src="/images/profile.png"
                   alt="Mario Flores"
                   className="h-full w-full object-cover object-[30%_82%] scale-150"
                 />

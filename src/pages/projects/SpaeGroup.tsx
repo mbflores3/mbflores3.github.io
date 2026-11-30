@@ -1,4 +1,16 @@
 import { Link } from "react-router-dom";
+import ProjectDocuments, { ProjectDocument } from "@/components/ProjectDocuments";
+
+const documents: ProjectDocument[] = [
+  {
+    title:
+      "Deep Reinforcement Learning-Based Navigation in Uncertain Dynamic Environments Using Continuous Occupancy Probability Map Representations",
+    type: "Research paper · 2026",
+    description:
+      "DRL framework combining continuous probabilistic occupancy maps with risk-aware Soft Actor-Critic policy learning for quadrotor UAV navigation among static and dynamic uncertain obstacles, validated in PX4-SITL/Gazebo.",
+    src: "/images/SPAE-Group/2026_Paper_Melany___Fusion.pdf",
+  },
+];
 
 const SpaeGroup = () => {
   const technologies = [
@@ -45,8 +57,8 @@ const SpaeGroup = () => {
 
         {/* Hero */}
         <img
-          src="/images/projects/spae/spae-hero.jpg"
-          alt="LiDAR-equipped UAV research platform"
+          src="/images/SPAE-Group/spaegrou-hero.png"
+          alt="UAV navigation in Gazebo and RViz"
           className="w-full max-h-[520px] object-cover rounded-lg mb-16"
         />
 
@@ -104,8 +116,8 @@ const SpaeGroup = () => {
             {/* UAV */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/projects/spae/uav-platform.jpg"
-                alt="Laboratory UAV platform"
+                src="/images/SPAE-Group/Screenshot from 2026-07-24 08-02-30.png"
+                alt="UAV model with LiDAR mount"
                 className="w-full h-64 object-cover"
               />
 
@@ -129,8 +141,8 @@ const SpaeGroup = () => {
             {/* LiDAR */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/projects/spae/lidar-mount.jpg"
-                alt="Custom LiDAR mounting structure"
+                src="/images/SPAE-Group/CollisionAvoidance.png"
+                alt="Simulated LiDAR scan around an obstacle"
                 className="w-full h-64 object-cover"
               />
 
@@ -185,7 +197,7 @@ const SpaeGroup = () => {
             </div>
 
             <img
-              src="/images/projects/spae/gazebo-model.jpg"
+              src="/images/SPAE-Group/Screenshot from 2026-10-15 18-50-52.png"
               alt="UAV simulation in Gazebo"
               className="rounded-lg w-full"
             />
@@ -321,6 +333,9 @@ const SpaeGroup = () => {
           </div>
         </section>
 
+        {/* Papers */}
+        <ProjectDocuments documents={documents} />
+
         {/* Technologies */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">
@@ -348,25 +363,25 @@ const SpaeGroup = () => {
           <div className="grid md:grid-cols-2 gap-6">
 
             <img
-              src="/images/projects/spae/uav-front.jpg"
-              alt="Laboratory UAV"
+              src="/images/SPAE-Group/NMPC_HOCBF_Detour.png"
+              alt="NMPC + HOCBF architecture with detour waypoint"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/projects/spae/lidar-integration.jpg"
-              alt="LiDAR integrated into the UAV"
+              src="/images/SPAE-Group/Screenshot from 2026-10-15 18-52-14.png"
+              alt="LiDAR scan of obstacles in Gazebo"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/projects/spae/gazebo-simulation.jpg"
-              alt="UAV simulation in Gazebo"
+              src="/images/SPAE-Group/Screenshot from 2026-06-23 22-04-14.png"
+              alt="2D MPC-CBF prototype avoiding obstacles"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/projects/spae/rviz-navigation.jpg"
+              src="/images/SPAE-Group/Screenshot from 2026-10-21 21-54-30.png"
               alt="UAV navigation visualization in RViz"
               className="rounded-lg w-full h-80 object-cover"
             />

@@ -1,4 +1,150 @@
 import { Link } from "react-router-dom";
+import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
+
+const datasetGallery: GalleryImage[] = [
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150651.png",
+    "caption": "Plantation orthomosaic"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-11-01 11-52-04.png",
+    "caption": "Dense-canopy orthomosaic"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-11-01 10-16-49.png",
+    "caption": "Orthomosaic tiling grid"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-11-01 10-34-54.png",
+    "caption": "Labeled regions over the orthomosaic"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-10-27 14-20-32.png",
+    "caption": "Crown instance labels across the survey"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-11-01 11-26-35.png",
+    "caption": "Crown instance labels"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-11-01 12-35-14.png",
+    "caption": "Crown labels in dense canopy"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-11-03 20-26-32.png",
+    "caption": "Synthetic labels at survey scale"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150807.png",
+    "caption": "Tiled dataset patches",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150824.png",
+    "caption": "Raw tile and ground-truth labels",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-04-29 15-19-24.png",
+    "caption": "Instance mask of a training tile",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-05-06 11-41-28.png",
+    "caption": "UAV image tile"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-05-06 11-45-54.png",
+    "caption": "UAV image tile"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-05-06 11-52-45.png",
+    "caption": "UAV image tile"
+  }
+];
+
+const modelGallery: GalleryImage[] = [
+  {
+    "src": "/images/TarLab/TarLab-Hero.png",
+    "caption": "Input, ground truth, and predicted masks",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/TarLab-Hero3.png",
+    "caption": "Image, probability map, mask, and overlay",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150844.png",
+    "caption": "Image tile and predicted instance masks",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150900.png",
+    "caption": "Model predictions on the TarLab dataset",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150910.png",
+    "caption": "Model predictions on the NEON dataset",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150923.png",
+    "caption": "Ground truth vs. DeepForest prediction",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 151007.png",
+    "caption": "Benchmark of pretrained models",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 151213.png",
+    "caption": "Pretrained detectors compared across tiles",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-06-29 09-22-29.png",
+    "caption": "Benchmark result tables",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-04-29 15-01-27.png",
+    "caption": "Input, ground truth, and overlay",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-04-29 15-02-38.png",
+    "caption": "Probability map and binary prediction",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-04-29 15-06-46.png",
+    "caption": "Prediction visualization",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-10-20 13-43-44.png",
+    "caption": "SAM2 point prompts for crown refinement",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-10-20 13-45-34.png",
+    "caption": "SAM2 raw vs. refined crown mask",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-10-20 13-45-50.png",
+    "caption": "SAM2 raw vs. refined crown mask",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-10-20 13-46-10.png",
+    "caption": "SAM2 raw vs. refined crown mask",
+    "kind": "figure"
+  }
+];
 
 const TarLab = () => {
   const technologies = [
@@ -45,7 +191,7 @@ const TarLab = () => {
 
         {/* Hero */}
         <img
-          src="/images/projects/tarlab/tarlab-hero.jpg"
+          src="/images/TarLab/Screenshot from 2026-11-01 05-36-27.png"
           alt="UAV orthomosaic of forest environment in Talca"
           className="w-full max-h-[520px] object-cover rounded-lg mb-16"
         />
@@ -101,7 +247,7 @@ const TarLab = () => {
             {/* Annotation */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/projects/tarlab/annotation.jpg"
+                src="/images/TarLab/Screenshot from 2026-11-01 11-18-58.png"
                 alt="Tree crown annotation from UAV imagery"
                 className="w-full h-64 object-cover"
               />
@@ -126,7 +272,7 @@ const TarLab = () => {
             {/* CHM */}
             <div className="border border-border rounded-lg overflow-hidden">
               <img
-                src="/images/projects/tarlab/chm.jpg"
+                src="/images/TarLab/Screenshot from 2026-05-06 11-43-09.png"
                 alt="Canopy Height Model generated from UAV survey"
                 className="w-full h-64 object-cover"
               />
@@ -296,6 +442,10 @@ const TarLab = () => {
           </div>
         </section>
 
+        <PhotoGallery title="Dataset & Annotation" images={datasetGallery} intro="Orthomosaics, tiling, and crown labels created for training and evaluation." />
+
+        <PhotoGallery title="Models & Results" images={modelGallery} intro="Benchmarking pretrained detectors, fine-tuned segmentation, and SAM2-based label refinement." />
+
         {/* Technologies */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">
@@ -323,25 +473,25 @@ const TarLab = () => {
           <div className="grid md:grid-cols-2 gap-6">
 
             <img
-              src="/images/projects/tarlab/orthomosaic.jpg"
+              src="/images/TarLab/Captura de pantalla 2026-11-29 150756.png"
               alt="UAV orthomosaic used for tree crown analysis"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/projects/tarlab/annotations.jpg"
+              src="/images/TarLab/Screenshot from 2026-11-01 10-11-35.png"
               alt="Individual tree crown annotations"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/projects/tarlab/chm-result.jpg"
-              alt="Canopy Height Model"
+              src="/images/TarLab/Captura de pantalla 2026-11-29 150832.png"
+              alt="UAV image tile and ground-truth crown labels"
               className="rounded-lg w-full h-80 object-cover"
             />
 
             <img
-              src="/images/projects/tarlab/predictions.jpg"
+              src="/images/TarLab/Screenshot from 2026-04-23 21-56-02.png"
               alt="Tree crown segmentation model predictions"
               className="rounded-lg w-full h-80 object-cover"
             />
