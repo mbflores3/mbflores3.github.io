@@ -21,57 +21,22 @@ import {
 } from "lucide-react";
 
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 
 import { Navigation } from "@/components/Navigation";
-import { ProjectCard } from "@/components/ProjectCard";
 import { ToolCard } from "@/components/ToolCard";
 
 
 // ======================================================
-// SPORTS TOOLTIP
+// SPORTS
 // ======================================================
 
-const bookImages: Record<string, string> = {
-  Boxing: "/images/boxeo.jpeg",
-  Jiujitsu: "/images/jiujitsu.jpeg",
-  Mma: "/images/mma.jpeg",
-};
-
-function BookTooltip({
-  title,
-  children,
-}: {
-  title: string;
-  children: React.ReactNode;
-}) {
-  const [show, setShow] = useState(false);
-
-  return (
-    <span
-      className="relative cursor-pointer"
-      onMouseEnter={() => setShow(true)}
-      onMouseLeave={() => setShow(false)}
-    >
-      {children}
-
-      {show && bookImages[title] && (
-        <span className="absolute left-full top-1/2 z-50 ml-4 -translate-y-1/2 bg-card border border-border rounded shadow-lg p-2 w-40 flex flex-col items-center">
-          <img
-            src={bookImages[title]}
-            alt={`${title} cover`}
-            className="w-40 h-53 object-cover rounded mb-2"
-          />
-
-          <span className="text-xs text-muted-foreground text-center">
-            {title}
-          </span>
-        </span>
-      )}
-    </span>
-  );
-}
+const sports = [
+  { name: "Brazilian Jiu-Jitsu", image: "/images/jiujitsu.jpeg" },
+  { name: "Boxing", image: "/images/boxeo.jpeg" },
+  { name: "MMA", image: "/images/mma.jpeg" },
+];
 
 
 // ======================================================
@@ -527,72 +492,6 @@ const Index = () => {
         </div>
 
         {/* ==================================================
-            OTHER PROJECTS
-        ================================================== */}
-
-        <section
-          id="other projects"
-          className="py-12 section-fade-in"
-        >
-
-          <h2 className="text-4xl font-bold mb-3 text-foreground">
-            <span className="text-accent">//</span> Other Projects
-          </h2>
-
-          <p className="text-muted-foreground mb-8">
-            Additional robotics, autonomy, control, perception, and software
-            projects.
-          </p>
-
-
-          <Carousel
-            opts={{
-              align: "start",
-              loop: true,
-            }}
-            className="w-full"
-          >
-
-            <CarouselContent>
-
-
-
-
-              {/* Taco Delivery */}
-              <CarouselItem className="basis-full md:basis-1/2">
-
-                <div className="p-1">
-
-                  <ProjectCard
-                    title="Taco Delivery Drone"
-                    description="Computer-vision project for learning autonomous UAV precision landing in simulation through a taco-delivery scenario."
-                    tech={[
-                      "Python",
-                      "ROS",
-                      "Gazebo",
-                      "MAVLink",
-                      "OpenCV",
-                      "Image Processing",
-                    ]}
-                    github="https://github.com/mbflores3"
-                    image="/images/TacoDeliveryDrone.png"
-                  />
-
-                </div>
-
-              </CarouselItem>
-
-            </CarouselContent>
-
-            <CarouselPrevious />
-            <CarouselNext />
-            <CarouselDots />
-
-          </Carousel>
-
-        </section>
-
-        {/* ==================================================
             STUDIES
         ================================================== */}
 
@@ -852,41 +751,63 @@ const Index = () => {
           className="py-12 section-fade-in"
         >
 
-          <h2 className="text-4xl font-bold mb-8 text-foreground">
+          <h2 className="text-4xl font-bold mb-3 text-foreground">
             <span className="text-accent">//</span> Sports
           </h2>
 
+          <p className="text-muted-foreground mb-8">
+            Sports that keep me humble, constantly learning, and give me a
+            different perspective on the world.
+          </p>
 
-          <div className="terminal-border bg-card/50 p-8 rounded mb-8">
 
-            <p className="text-xl text-muted-foreground mb-6">
-              Sports that keep me humble, constantly learning, and give me a
-              different perspective on the world.
-            </p>
+          <Carousel
+            opts={{
+              align: "start",
+              loop: true,
+            }}
+            className="w-full"
+          >
 
-            <ul className="list-disc list-inside space-y-2 text-foreground">
+            <CarouselContent>
 
-              <li>
-                <BookTooltip title="Boxing">
-                  <strong>Boxing</strong>
-                </BookTooltip>
-              </li>
+              {sports.map((sport) => (
 
-              <li>
-                <BookTooltip title="Jiujitsu">
-                  <strong>Brazilian Jiu-Jitsu</strong>
-                </BookTooltip>
-              </li>
+                <CarouselItem
+                  key={sport.name}
+                  className="basis-full md:basis-1/2"
+                >
 
-              <li>
-                <BookTooltip title="Mma">
-                  <strong>MMA</strong>
-                </BookTooltip>
-              </li>
+                  <div className="p-1">
 
-            </ul>
+                    <div className="terminal-border bg-card rounded overflow-hidden">
 
-          </div>
+                      <img
+                        src={sport.image}
+                        alt={sport.name}
+                        loading="lazy"
+                        className="w-full h-96 object-cover"
+                      />
+
+                      <h3 className="text-xl font-semibold text-primary p-5">
+                        {sport.name}
+                      </h3>
+
+                    </div>
+
+                  </div>
+
+                </CarouselItem>
+
+              ))}
+
+            </CarouselContent>
+
+            <CarouselPrevious />
+            <CarouselNext />
+            <CarouselDots />
+
+          </Carousel>
 
         </section>
 
