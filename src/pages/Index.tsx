@@ -174,6 +174,18 @@ const featuredWork = [
     image: "/images/Robot-X/opencv-landing2.png",
     url: "/projects/robotx",
   },
+
+  {
+    period: "University Project",
+    category: "MOBILE MANIPULATION · PERCEPTION",
+    title: "Wall2 — Face Mask Collector Robot",
+    organization: "Pontificia Universidad Católica de Chile",
+    description:
+      "Autonomous mobile robot built from scratch to detect and collect discarded face masks around campus, combining OpenCV detection, PID wheel control, and a servo gripper arm.",
+    tech: ["Python", "OpenCV", "Arduino", "PID"],
+    image: "/images/wall2/wall1.jpeg",
+    url: "/projects/wall2",
+  },
 ];
 
 
@@ -441,7 +453,7 @@ const Index = () => {
 
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
                 <FileText size={16} />
-                <span>Under submission</span>
+                <span>Revise and resubmit</span>
               </div>
 
             </div>
@@ -533,30 +545,6 @@ const Index = () => {
             <CarouselContent>
 
 
-              {/* Wall2 */}
-              <CarouselItem className="basis-full md:basis-1/2">
-
-                <div className="p-1">
-
-                  <ProjectCard
-                    title="Wall2 - Face Mask Collector Robot"
-                    description="Autonomous robot developed to collect discarded face masks around the university campus following pandemic restrictions."
-                    tech={[
-                      "Python",
-                      "Arduino",
-                      "PID",
-                      "OpenCV",
-                      "Fusion 360",
-                      "ML",
-                      "KiCad",
-                    ]}
-                    github="https://github.com/mbflores3/Wall2---Face-Mask-Collector"
-                    image="/images/Wall2Construction.jpeg"
-                  />
-
-                </div>
-
-              </CarouselItem>
 
               {/* Collision Detector */}
               <CarouselItem className="basis-full md:basis-1/2">

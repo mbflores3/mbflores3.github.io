@@ -11,6 +11,7 @@ import Xautomation from "./pages/projects/Xautomation";
 import RobotX from "./pages/projects/RobotX";
 import Mariscope from "./pages/projects/Mariscope";
 import LAD from "./pages/projects/LAD";
+import Wall2 from "./pages/projects/Wall2";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -30,6 +31,7 @@ const App = () => (
           <Route path="/projects/robotx" element={<RobotX />} />
           <Route path="/projects/mariscope" element={<Mariscope />} />
           <Route path="/projects/uai" element={<LAD />} />
+          <Route path="/projects/wall2" element={<Wall2 />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

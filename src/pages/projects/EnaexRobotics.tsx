@@ -1,4 +1,28 @@
 import { Link } from "react-router-dom";
+import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
+
+const fieldGallery: GalleryImage[] = [
+  {
+    "src": "/images/Enaex-Robotics/Cabezal.jpeg",
+    "caption": "Robotic loading head assembly"
+  },
+  {
+    "src": "/images/Enaex-Robotics/field-operation-1.jpeg",
+    "caption": "Field operation with Enaex robotic platform"
+  },
+  {
+    "src": "/images/Enaex-Robotics/underground-robot.jpeg",
+    "caption": "Robotic system during mining field testing"
+  },
+  {
+    "src": "/images/Enaex-Robotics/navigation-system.jpeg",
+    "caption": "Autonomous navigation system"
+  },
+  {
+    "src": "/images/Enaex-Robotics/underground-operation.jpeg",
+    "caption": "Underground robotic operation"
+  }
+];
 
 const EnaexRobotics = () => {
   const technologies = [
@@ -221,6 +245,8 @@ const EnaexRobotics = () => {
           </div>
         </section>
 
+        <PhotoGallery title="Field Work" images={fieldGallery} intro="Robotic platforms and hardware during development and field testing." />
+
         {/* Technologies */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">
@@ -282,40 +308,6 @@ const EnaexRobotics = () => {
           </div>
         </section>
 
-        {/* Gallery */}
-        <section>
-          <h2 className="text-3xl font-bold mb-8">
-            <span className="text-accent">//</span> Gallery
-          </h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-
-            <img
-              src="/images/Enaex-Robotics/field-operation-1.jpeg"
-              alt="Field operation with Enaex robotic platform"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/Enaex-Robotics/underground-robot.jpeg"
-              alt="Robotic system during mining field testing"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/Enaex-Robotics/navigation-system.jpeg"
-              alt="Autonomous navigation system"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/Enaex-Robotics/underground-operation.jpeg"
-              alt="Underground robotic operation"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-          </div>
-        </section>
 
       </div>
     </main>

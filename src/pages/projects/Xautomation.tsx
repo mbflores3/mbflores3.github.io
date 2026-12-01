@@ -46,6 +46,24 @@ const pcbGallery: GalleryImage[] = [
     "src": "/images/2xAutomation/scheme4.png",
     "caption": "Schematic — communication interface",
     "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/scheme2.png",
+    "caption": "Electronic schematic development",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/components1.png",
+    "caption": "PCB routing and component placement",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/2xAutomation/pcb5.jpeg",
+    "caption": "3D PCB visualization"
+  },
+  {
+    "src": "/images/2xAutomation/pcb6.jpeg",
+    "caption": "Manufactured and assembled PCB"
   }
 ];
 import ProjectDocuments, { ProjectDocument } from "@/components/ProjectDocuments";
@@ -388,40 +406,6 @@ const Xautomation = () => {
           </div>
         </section>
 
-        {/* Gallery */}
-        <section>
-          <h2 className="text-3xl font-bold mb-8">
-            <span className="text-accent">//</span> Gallery
-          </h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-
-            <img
-              src="/images/2xAutomation/scheme2.png"
-              alt="Electronic schematic development"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/2xAutomation/components1.png"
-              alt="PCB routing and component placement"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/2xAutomation/pcb5.jpeg"
-              alt="3D PCB visualization"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/2xAutomation/pcb6.jpeg"
-              alt="Manufactured and assembled PCB"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-          </div>
-        </section>
 
       </div>
     </main>

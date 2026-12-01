@@ -3,6 +3,22 @@ import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
 
 const moreGallery: GalleryImage[] = [
   {
+    "src": "/images/Mariscope/rov.jpeg",
+    "caption": "Remotely operated vehicle"
+  },
+  {
+    "src": "/images/Mariscope/deployment.jpeg",
+    "caption": "ROV deployment from the inspection vessel"
+  },
+  {
+    "src": "/images/Mariscope/underwater-inspection.jpeg",
+    "caption": "Underwater structural inspection"
+  },
+  {
+    "src": "/images/Mariscope/patagonia.jpeg",
+    "caption": "Inspection operations in Patagonia"
+  },
+  {
     "src": "/images/Mariscope/1.jpeg",
     "caption": "ROV electronics housing during maintenance"
   },
@@ -343,7 +359,7 @@ const Mariscope = () => {
           </div>
         </section>
 
-        <PhotoGallery title="Maintenance & Testing" images={moreGallery} />
+        <PhotoGallery title="Field Work, Maintenance & Testing" images={moreGallery} />
 
         {/* Technologies */}
         <section className="mb-16">
@@ -363,40 +379,6 @@ const Mariscope = () => {
           </div>
         </section>
 
-        {/* Gallery */}
-        <section>
-          <h2 className="text-3xl font-bold mb-8">
-            <span className="text-accent">//</span> Gallery
-          </h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-
-            <img
-              src="/images/Mariscope/rov.jpeg"
-              alt="Remotely Operated Vehicle"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/Mariscope/deployment.jpeg"
-              alt="ROV deployment from inspection vessel"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/Mariscope/underwater-inspection.jpeg"
-              alt="Underwater structural inspection"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/Mariscope/patagonia.jpeg"
-              alt="Inspection operations in Patagonia"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-          </div>
-        </section>
 
       </div>
     </main>

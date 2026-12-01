@@ -1,7 +1,33 @@
 import { Link } from "react-router-dom";
 import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
+import ProjectDocuments, { ProjectDocument } from "@/components/ProjectDocuments";
+
+const documents: ProjectDocument[] = [
+  {
+    title:
+      "Assessment of Light Environment Conditions for Reconstruction of Multispectral Images by Conditional Adversarial Networks",
+    type: "Research paper · Under review",
+    notice:
+      "This paper received a \"Revise and resubmit\" decision and is currently being revised. The PDF will be uploaded here soon.",
+    // src: "/images/TarLab/paper.pdf",  // ← add once the PDF is ready
+  },
+];
 
 const datasetGallery: GalleryImage[] = [
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150756.png",
+    "caption": "UAV orthomosaic used for tree crown analysis",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-11-01 10-11-35.png",
+    "caption": "Individual tree crown annotations"
+  },
+  {
+    "src": "/images/TarLab/Captura de pantalla 2026-11-29 150832.png",
+    "caption": "UAV image tile and ground-truth crown labels",
+    "kind": "figure"
+  },
   {
     "src": "/images/TarLab/Captura de pantalla 2026-11-29 150651.png",
     "caption": "Plantation orthomosaic"
@@ -143,6 +169,10 @@ const modelGallery: GalleryImage[] = [
     "src": "/images/TarLab/Screenshot from 2026-10-20 13-46-10.png",
     "caption": "SAM2 raw vs. refined crown mask",
     "kind": "figure"
+  },
+  {
+    "src": "/images/TarLab/Screenshot from 2026-04-23 21-56-02.png",
+    "caption": "Tree crown segmentation model predictions"
   }
 ];
 
@@ -424,23 +454,8 @@ const TarLab = () => {
           </div>
         </section>
 
-        {/* Publication */}
-        <section className="mb-16">
-          <h2 className="text-3xl font-bold mb-6">
-            <span className="text-accent">//</span> Publication
-          </h2>
-
-          <div className="border border-border rounded-lg p-7">
-            <p className="text-accent font-mono text-sm mb-3">
-              MANUSCRIPT IN PREPARATION
-            </p>
-
-            <p className="text-lg font-semibold leading-relaxed">
-              Assessment of Light Environment Conditions for Reconstruction
-              of Multispectral Images by Conditional Adversarial Networks
-            </p>
-          </div>
-        </section>
+        {/* Papers */}
+        <ProjectDocuments documents={documents} />
 
         <PhotoGallery title="Dataset & Annotation" images={datasetGallery} intro="Orthomosaics, tiling, and crown labels created for training and evaluation." />
 
@@ -464,40 +479,6 @@ const TarLab = () => {
           </div>
         </section>
 
-        {/* Gallery */}
-        <section>
-          <h2 className="text-3xl font-bold mb-8">
-            <span className="text-accent">//</span> Gallery
-          </h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-
-            <img
-              src="/images/TarLab/Captura de pantalla 2026-11-29 150756.png"
-              alt="UAV orthomosaic used for tree crown analysis"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/TarLab/Screenshot from 2026-11-01 10-11-35.png"
-              alt="Individual tree crown annotations"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/TarLab/Captura de pantalla 2026-11-29 150832.png"
-              alt="UAV image tile and ground-truth crown labels"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/TarLab/Screenshot from 2026-04-23 21-56-02.png"
-              alt="Tree crown segmentation model predictions"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-          </div>
-        </section>
 
       </div>
     </main>

@@ -1,5 +1,34 @@
 import { Link } from "react-router-dom";
+import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
 import ProjectDocuments, { ProjectDocument } from "@/components/ProjectDocuments";
+
+const ladGallery: GalleryImage[] = [
+  {
+    "src": "/images/LAD/Qcar1.png",
+    "caption": "QCar driving autonomously on the test track"
+  },
+  {
+    "src": "/images/LAD/Qcar4.png",
+    "caption": "QCar following the lane on the scaled city map"
+  },
+  {
+    "src": "/images/LAD/Qcar2.png",
+    "caption": "ROS Visual IDE monitoring the QCar on the track map"
+  },
+  {
+    "src": "/images/LAD/Qcar3.png",
+    "caption": "Live QCar camera and depth streams in the Visual IDE"
+  },
+  {
+    "src": "/images/LAD/Screenshot from 2026-09-26 21-56-26.png",
+    "caption": "ROS Visual IDE map creator",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/LAD/SimLAD.png",
+    "caption": "Autonomous vehicle simulation environment"
+  }
+];
 
 const documents: ProjectDocument[] = [
   {
@@ -181,6 +210,8 @@ const LAD = () => {
         {/* Papers */}
         <ProjectDocuments documents={documents} />
 
+        <PhotoGallery title="QCar Platform & Visual IDE" images={ladGallery} intro="Running autonomous-vehicle software built with L.A.D. on the QCar platform and in simulation." />
+
         {/* Technologies */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">
@@ -199,26 +230,6 @@ const LAD = () => {
           </div>
         </section>
 
-        {/* Gallery */}
-        <section>
-          <h2 className="text-3xl font-bold mb-8">
-            <span className="text-accent">//</span> Gallery
-          </h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-            <img
-              src="/images/LAD/Screenshot from 2026-09-26 21-56-26.png"
-              alt="ROS Visual IDE map creator"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/LAD/SimLAD.png"
-              alt="Autonomous vehicle simulation environment"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-          </div>
-        </section>
 
       </div>
     </main>

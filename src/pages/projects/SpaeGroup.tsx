@@ -1,5 +1,27 @@
 import { Link } from "react-router-dom";
+import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
 import ProjectDocuments, { ProjectDocument } from "@/components/ProjectDocuments";
+
+const simGallery: GalleryImage[] = [
+  {
+    "src": "/images/SPAE-Group/NMPC_HOCBF_Detour.png",
+    "caption": "NMPC + HOCBF architecture with detour waypoint",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/SPAE-Group/Screenshot from 2026-10-15 18-52-14.png",
+    "caption": "LiDAR scan of obstacles in Gazebo"
+  },
+  {
+    "src": "/images/SPAE-Group/Screenshot from 2026-06-23 22-04-14.png",
+    "caption": "2D MPC-CBF prototype avoiding obstacles",
+    "kind": "figure"
+  },
+  {
+    "src": "/images/SPAE-Group/Screenshot from 2026-10-21 21-54-30.png",
+    "caption": "UAV navigation visualization in RViz"
+  }
+];
 
 const documents: ProjectDocument[] = [
   {
@@ -336,6 +358,8 @@ const SpaeGroup = () => {
         {/* Papers */}
         <ProjectDocuments documents={documents} />
 
+        <PhotoGallery title="Simulation & Control" images={simGallery} intro="Control architecture and ROS 2/Gazebo simulation results." />
+
         {/* Technologies */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold mb-6">
@@ -354,40 +378,6 @@ const SpaeGroup = () => {
           </div>
         </section>
 
-        {/* Gallery */}
-        <section>
-          <h2 className="text-3xl font-bold mb-8">
-            <span className="text-accent">//</span> Gallery
-          </h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-
-            <img
-              src="/images/SPAE-Group/NMPC_HOCBF_Detour.png"
-              alt="NMPC + HOCBF architecture with detour waypoint"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/SPAE-Group/Screenshot from 2026-10-15 18-52-14.png"
-              alt="LiDAR scan of obstacles in Gazebo"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/SPAE-Group/Screenshot from 2026-06-23 22-04-14.png"
-              alt="2D MPC-CBF prototype avoiding obstacles"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/SPAE-Group/Screenshot from 2026-10-21 21-54-30.png"
-              alt="UAV navigation visualization in RViz"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-          </div>
-        </section>
 
       </div>
     </main>

@@ -1,7 +1,38 @@
 import { Link } from "react-router-dom";
 import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
 
+const buildGallery: GalleryImage[] = [
+  {
+    "src": "/images/Robot-X/drone4.jpeg",
+    "caption": "Assembling the multirotor frame"
+  },
+  {
+    "src": "/images/Robot-X/drone1.jpeg",
+    "caption": "Custom UAV frame with 3D-printed parts"
+  },
+  {
+    "src": "/images/Robot-X/drone2.jpeg",
+    "caption": "Configuring the flight controller"
+  },
+  {
+    "src": "/images/Robot-X/drone8.jpeg",
+    "caption": "Flight-controller sensor calibration"
+  },
+  {
+    "src": "/images/Robot-X/drone3.jpeg",
+    "caption": "FPV goggles during flight tests"
+  },
+  {
+    "src": "/images/Robot-X/opencv-landing.png",
+    "caption": "UAV precision landing development"
+  }
+];
+
 const teamGallery: GalleryImage[] = [
+  {
+    "src": "/images/Robot-X/Caleuche4.png",
+    "caption": "UAV set up before the competition"
+  },
   {
     "src": "/images/Robot-X/web/DSC05033.jpg",
     "caption": "Team preparing the vehicles"
@@ -129,6 +160,10 @@ const waterGallery: GalleryImage[] = [
 
 const uavGallery: GalleryImage[] = [
   {
+    "src": "/images/Robot-X/Caleuche3.png",
+    "caption": "UAV operating together with the WAM-V"
+  },
+  {
     "src": "/images/Robot-X/web/DSC05329.jpg",
     "caption": "UAV flight test"
   },
@@ -190,6 +225,10 @@ const simGallery: GalleryImage[] = [
   {
     "src": "/images/Robot-X/Screenshot from 2026-06-10 22-49-18.png",
     "caption": "Underwater simulation"
+  },
+  {
+    "src": "/images/Robot-X/bluerov-simulation.png",
+    "caption": "BlueROV control development and simulation"
   }
 ];
 
@@ -536,6 +575,8 @@ const RobotX = () => {
           </div>
         </section>
 
+        <PhotoGallery title="UAV Build" images={buildGallery} intro="Building and configuring the custom multirotor used for the precision-landing research." />
+
         <PhotoGallery title="Team & Integration" images={teamGallery} intro="Preparing the vehicles with Team Caleuche UC." />
 
         <PhotoGallery title="Pool Testing" images={waterGallery} intro="BlueROV and WAM-V trials in the water." />
@@ -562,40 +603,6 @@ const RobotX = () => {
           </div>
         </section>
 
-        {/* Gallery */}
-        <section>
-          <h2 className="text-3xl font-bold mb-8">
-            <span className="text-accent">//</span> Gallery
-          </h2>
-
-          <div className="grid md:grid-cols-2 gap-6">
-
-            <img
-              src="/images/Robot-X/opencv-landing.png"
-              alt="UAV precision landing development"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-            
-            <img
-              src="/images/Robot-X/Caleuche4.png"
-              alt="UAV set up befor comp"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/Robot-X/Caleuche3.png"
-              alt="UAV operating together with the WAM-V"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-            <img
-              src="/images/Robot-X/bluerov-simulation.png"
-              alt="BlueROV control development and simulation"
-              className="rounded-lg w-full h-80 object-cover"
-            />
-
-          </div>
-        </section>
 
       </div>
     </main>
