@@ -436,8 +436,8 @@ const Index = () => {
             <div className="terminal-border bg-card p-6 rounded hover:glow-primary transition-all duration-300">
 
               <h3 className="text-xl font-semibold text-primary mb-2">
-                Assessment of Light Environment Conditions for Reconstruction
-                of Multispectral Images by Conditional Adversarial Networks
+                Label-Efficient Tree Crown Delineation Through Illumination
+                Diversity and Multispectral UAV Observations
               </h3>
 
               <p className="text-muted-foreground mb-3">
@@ -445,10 +445,9 @@ const Index = () => {
               </p>
 
               <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                Investigation of multispectral image reconstruction using
-                conditional adversarial networks, with particular attention
-                to reconstruction robustness under varying illumination
-                conditions.
+                Label-efficient tree crown delineation from multispectral UAV
+                imagery, using illumination diversity to reduce reliance on
+                costly manual annotations.
               </p>
 
               <div className="flex items-center gap-2 text-sm text-muted-foreground">

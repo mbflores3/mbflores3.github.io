@@ -5,7 +5,7 @@ import ProjectDocuments, { ProjectDocument } from "@/components/ProjectDocuments
 const documents: ProjectDocument[] = [
   {
     title:
-      "Assessment of Light Environment Conditions for Reconstruction of Multispectral Images by Conditional Adversarial Networks",
+      "Label-Efficient Tree Crown Delineation Through Illumination Diversity and Multispectral UAV Observations",
     type: "Research paper · Under review",
     notice:
       "This paper received a \"Revise and resubmit\" decision and is currently being revised. The PDF will be uploaded here soon.",
