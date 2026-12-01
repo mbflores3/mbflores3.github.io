@@ -186,6 +186,18 @@ const featuredWork = [
     image: "/images/wall2/wall1.jpeg",
     url: "/projects/wall2",
   },
+
+  {
+    period: "2023",
+    category: "MACHINE LEARNING · AGRICULTURAL ROBOTICS",
+    title: "Collision Detection for an Agricultural Robot",
+    organization: "Paltech",
+    description:
+      "Machine-learning collision detection from motor-current signals of an agricultural robot, deployed in ROS 2 to abort the extraction cycle in real time.",
+    tech: ["Python", "Scikit-learn", "Signal Processing", "ROS 2"],
+    image: "/images/Collision-Detection/Robot1.png",
+    url: "/projects/collisiondetection",
+  },
 ];
 
 
@@ -545,29 +557,6 @@ const Index = () => {
 
 
 
-              {/* Collision Detector */}
-              <CarouselItem className="basis-full md:basis-1/2">
-
-                <div className="p-1">
-
-                  <ProjectCard
-                    title="Collision Detector"
-                    description="Collision detection for an agricultural robot using XGBoost and ROS 2."
-                    tech={[
-                      "Python",
-                      "Pandas",
-                      "NumPy",
-                      "Scikit-learn",
-                      "ROS 2",
-                      "XGBoost",
-                    ]}
-                    github="https://github.com/mbflores3/Colission-detection"
-                    image="/images/CollisionDetection.png"
-                  />
-
-                </div>
-
-              </CarouselItem>
 
               {/* Taco Delivery */}
               <CarouselItem className="basis-full md:basis-1/2">
