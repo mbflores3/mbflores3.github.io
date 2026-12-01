@@ -84,7 +84,7 @@ const Wall2 = () => {
         {/* Header */}
         <div className="mb-12">
           <p className="text-accent font-mono mb-3">
-            University Project · Mobile Manipulation
+            2022 · University Project · Mobile Manipulation
           </p>
 
           <h1 className="text-4xl md:text-5xl font-bold mb-4">

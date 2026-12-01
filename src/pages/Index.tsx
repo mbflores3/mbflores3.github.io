@@ -176,7 +176,7 @@ const featuredWork = [
   },
 
   {
-    period: "University Project",
+    period: "2022",
     category: "MOBILE MANIPULATION · PERCEPTION",
     title: "Wall2 — Face Mask Collector Robot",
     organization: "Pontificia Universidad Católica de Chile",
