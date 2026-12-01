@@ -57,6 +57,18 @@ const featuredWork = [
   },
 
   {
+    period: "2022 · 2024 · 2026",
+    category: "MULTI-PLATFORM ROBOTICS",
+    title: "Maritime RobotX",
+    organization: "Team Caleuche UC",
+    description:
+      "Development of aerial, surface, and underwater robotic systems for the international Maritime RobotX competition, including UAV precision landing and BlueROV motion control.",
+    tech: ["ROS", "OpenCV", "UAV", "BlueROV"],
+    image: "/images/Robot-X/Caleuche1.png",
+    url: "/projects/robotx",
+  },
+
+  {
     period: "2025 — Present",
     category: "AUTONOMY RESEARCH · UAV",
     title: "UAV Navigation Under Uncertainty",
@@ -81,7 +93,7 @@ const featuredWork = [
   },
 
   {
-    period: "2026 — Present",
+    period: "2026 ",
     category: "AUTONOMOUS VEHICLES · RESEARCH",
     title: "Autonomous Vehicle Research",
     organization: "Adolfo Ibañez University",
@@ -105,15 +117,15 @@ const featuredWork = [
   },
 
   {
-    period: "2022 · 2024 · 2026",
-    category: "MULTI-PLATFORM ROBOTICS",
-    title: "Maritime RobotX",
-    organization: "Team Caleuche UC",
+    period: "2023",
+    category: "MACHINE LEARNING · AGRICULTURAL ROBOTICS",
+    title: "Collision Detection for an Agricultural Robot",
+    organization: "Paltech",
     description:
-      "Development of aerial, surface, and underwater robotic systems for the international Maritime RobotX competition, including UAV precision landing and BlueROV motion control.",
-    tech: ["ROS", "OpenCV", "UAV", "BlueROV"],
-    image: "/images/Robot-X/Caleuche1.png",
-    url: "/projects/robotx",
+      "Machine-learning collision detection from motor-current signals of an agricultural robot, deployed in ROS 2 to abort the extraction cycle in real time.",
+    tech: ["Python", "Scikit-learn", "Signal Processing", "ROS 2"],
+    image: "/images/Collision-Detection/Robot1.png",
+    url: "/projects/collisiondetection",
   },
 
   {
@@ -129,18 +141,6 @@ const featuredWork = [
   },
 
   {
-    period: "2021 — 2022",
-    category: "UNDERGRADUATE RESEARCH · UAV",
-    title: "Vision-Based UAV Precision Landing",
-    organization: "Compass Lab",
-    description:
-      "Undergraduate research with Prof. Giancarlo Troni on autonomous UAV precision landing using Python, ROS, OpenCV, and a custom-built multirotor platform.",
-    tech: ["Python", "ROS", "OpenCV", "UAV"],
-    image: "/images/Robot-X/opencv-landing2.png",
-    url: "/projects/robotx",
-  },
-
-  {
     period: "2022",
     category: "MOBILE MANIPULATION · PERCEPTION",
     title: "Wall2 — Face Mask Collector Robot",
@@ -153,15 +153,15 @@ const featuredWork = [
   },
 
   {
-    period: "2023",
-    category: "MACHINE LEARNING · AGRICULTURAL ROBOTICS",
-    title: "Collision Detection for an Agricultural Robot",
-    organization: "Paltech",
+    period: "2021 — 2022",
+    category: "UNDERGRADUATE RESEARCH · UAV",
+    title: "Vision-Based UAV Precision Landing",
+    organization: "Compass Lab",
     description:
-      "Machine-learning collision detection from motor-current signals of an agricultural robot, deployed in ROS 2 to abort the extraction cycle in real time.",
-    tech: ["Python", "Scikit-learn", "Signal Processing", "ROS 2"],
-    image: "/images/Collision-Detection/Robot1.png",
-    url: "/projects/collisiondetection",
+      "Undergraduate research with Prof. Giancarlo Troni on autonomous UAV precision landing using Python, ROS, OpenCV, and a custom-built multirotor platform.",
+    tech: ["Python", "ROS", "OpenCV", "UAV"],
+    image: "/images/Robot-X/opencv-landing2.png",
+    url: "/projects/robotx",
   },
 ];
 
