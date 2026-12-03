@@ -141,6 +141,18 @@ const featuredWork = [
   },
 
   {
+    period: "2022 — 2023",
+    category: "PRODUCT · INNOVATION GRANT",
+    title: "Espoter — Parking-Sharing App",
+    organization: "CORFO Semilla Inicia",
+    description:
+      "Two-sided app connecting drivers with idle private parking spots. Selected by CORFO among the top 5 innovative ideas in the Arica & Parinacota region, with approximately USD 20,000 in funding.",
+    tech: ["Product Design", "UX/UI", "Marketplace", "Market Validation"],
+    image: "/images/EspoterApp/web/hero.jpg",
+    url: "/projects/espoter",
+  },
+
+  {
     period: "2022",
     category: "MOBILE MANIPULATION · PERCEPTION",
     title: "Wall2 — Face Mask Collector Robot",

@@ -13,6 +13,7 @@ import Mariscope from "./pages/projects/Mariscope";
 import LAD from "./pages/projects/LAD";
 import Wall2 from "./pages/projects/Wall2";
 import CollisionDetection from "./pages/projects/CollisionDetection";
+import Espoter from "./pages/projects/Espoter";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -34,6 +35,7 @@ const App = () => (
           <Route path="/projects/uai" element={<LAD />} />
           <Route path="/projects/wall2" element={<Wall2 />} />
           <Route path="/projects/collisiondetection" element={<CollisionDetection />} />
+          <Route path="/projects/espoter" element={<Espoter />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

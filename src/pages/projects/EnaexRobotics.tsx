@@ -3,6 +3,14 @@ import PhotoGallery, { GalleryImage } from "@/components/PhotoGallery";
 
 const fieldGallery: GalleryImage[] = [
   {
+    "src": "/images/Enaex-Robotics/teniente1-crop.jpeg",
+    "caption": "Team at the first demo of the teleoperated autonomous truck for blasting in an operating mine"
+  },
+  {
+    "src": "/images/Enaex-Robotics/teniente2-crop.jpeg",
+    "caption": "Demo crew with the autonomous truck in the underground mine"
+  },
+  {
     "src": "/images/Enaex-Robotics/Cabezal.jpeg",
     "caption": "Robotic loading head assembly"
   },
@@ -245,7 +253,7 @@ const EnaexRobotics = () => {
           </div>
         </section>
 
-        <PhotoGallery title="Field Work" images={fieldGallery} intro="Robotic platforms and hardware during development and field testing." />
+        <PhotoGallery title="Field Work" images={fieldGallery} intro="From the first teleoperated autonomous-truck demo in an operating mine to development and field testing of the robotic platforms." />
 
         {/* Technologies */}
         <section className="mb-16">
