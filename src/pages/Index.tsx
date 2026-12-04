@@ -18,6 +18,7 @@ import {
   Server,
   Cpu,
   FileText,
+  ExternalLink,
 } from "lucide-react";
 
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
@@ -174,6 +175,47 @@ const featuredWork = [
     tech: ["Python", "ROS", "OpenCV", "UAV"],
     image: "/images/Robot-X/opencv-landing2.png",
     url: "/projects/robotx",
+  },
+];
+
+
+// ======================================================
+// PUBLICATIONS DATA
+// ======================================================
+// Add `pdf` when a paper's file is in public/ to show the "Read paper" link.
+
+const publications: {
+  title: string;
+  venue: string;
+  description: string;
+  status: string;
+  pdf?: string;
+}[] = [
+  {
+    title:
+      "Label-Efficient Tree Crown Delineation Through Illumination Diversity and Multispectral UAV Observations",
+    venue: "TarLab · Research manuscript",
+    description:
+      "Label-efficient tree crown delineation from multispectral UAV imagery, using illumination diversity to reduce reliance on costly manual annotations.",
+    status: "Revise and resubmit",
+  },
+  {
+    title:
+      "Deep Reinforcement Learning-Based Navigation in Uncertain Dynamic Environments Using Continuous Occupancy Probability Map Representations",
+    venue: "SPAE Group · Research manuscript",
+    description:
+      "Deep reinforcement learning framework combining continuous probabilistic occupancy maps with risk-aware Soft Actor-Critic policy learning for quadrotor UAV navigation among static and dynamic uncertain obstacles.",
+    status: "Under submission",
+    pdf: "/images/SPAE-Group/2026_Paper_Melany___Fusion.pdf",
+  },
+  {
+    title:
+      "L.A.D: A Visual ROS 2 and Nav2 Platform for Learning, Prototyping, and Reproducing Autonomous Vehicle Software Architectures",
+    venue: "UAI Autonomous Vehicle Research · Research manuscript",
+    description:
+      "Presents L.A.D., a visual programming platform for designing, prototyping, and reproducing autonomous vehicle software architectures using ROS 2 and Nav2. The platform enables users to compose robotics functionality through reusable visual blocks while preserving the underlying ROS 2 communication and autonomy structure.",
+    status: "Under submission",
+    pdf: "/images/LAD/LAD_paper.pdf",
   },
 ];
 
@@ -420,88 +462,57 @@ const Index = () => {
 
           <div className="space-y-6">
 
+            {publications.map((pub) => (
 
-            {/* Multispectral */}
-            <div className="terminal-border bg-card p-6 rounded hover:glow-primary transition-all duration-300">
+              <div
+                key={pub.title}
+                className="terminal-border bg-card p-6 rounded hover:glow-primary transition-all duration-300"
+              >
 
-              <h3 className="text-xl font-semibold text-primary mb-2">
-                Label-Efficient Tree Crown Delineation Through Illumination
-                Diversity and Multispectral UAV Observations
-              </h3>
+                <h3 className="text-xl font-semibold text-primary mb-2">
+                  {pub.title}
+                </h3>
 
-              <p className="text-muted-foreground mb-3">
-                Research manuscript
-              </p>
+                <p className="text-muted-foreground mb-3">
+                  {pub.venue}
+                </p>
 
-              <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                Label-efficient tree crown delineation from multispectral UAV
-                imagery, using illumination diversity to reduce reliance on
-                costly manual annotations.
-              </p>
+                <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+                  {pub.description}
+                </p>
 
-              <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                <FileText size={16} />
-                <span>Revise and resubmit</span>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm">
+
+                  <span className="flex items-center gap-2 text-muted-foreground">
+                    <FileText size={16} />
+                    {pub.status}
+                  </span>
+
+                  {pub.pdf ? (
+                    <a
+                      href={encodeURI(pub.pdf)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 text-primary font-medium hover:underline"
+                    >
+                      <ExternalLink size={16} />
+                      Read paper (PDF)
+                    </a>
+                  ) : (
+                    <span className="text-muted-foreground font-mono text-xs">
+                      PDF coming soon
+                    </span>
+                  )}
+
+                </div>
+
               </div>
 
-            </div>
-
-
-            {/* Occupancy Probability Maps */}
-            <div className="terminal-border bg-card p-6 rounded hover:glow-primary transition-all duration-300">
-
-              <h3 className="text-xl font-semibold text-primary mb-2">
-                Occupancy Probability Maps Synthesis for Deep Reinforcement
-                Learning-Based Navigation in Uncertain Environments
-              </h3>
-
-              <p className="text-muted-foreground mb-3">
-                Research manuscript
-              </p>
-
-              <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-                Investigation of probabilistic representations of environmental
-                occupancy for deep reinforcement learning-based autonomous
-                navigation in uncertain environments.
-              </p>
-
-              <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                <FileText size={16} />
-                <span>Under submission</span>
-              </div>
-
-            </div>
+            ))}
 
           </div>
 
         </section>
-
-        {/* LAD */}
-        <div className="terminal-border bg-card p-6 rounded hover:glow-primary transition-all duration-300">
-        
-          <h3 className="text-xl font-semibold text-primary mb-2">
-            L.A.D: A Visual ROS 2 and Nav2 Platform for Learning, Prototyping,
-            and Reproducing Autonomous Vehicle Software Architectures
-          </h3>
-        
-          <p className="text-muted-foreground mb-3">
-            UAI Autonomous Vehicle Research · Research manuscript
-          </p>
-        
-          <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-            Presents L.A.D., a visual programming platform for designing,
-            prototyping, and reproducing autonomous vehicle software
-            architectures using ROS 2 and Nav2. The platform enables users to
-            compose robotics functionality through reusable visual blocks while
-            preserving the underlying ROS 2 communication and autonomy structure.
-          </p>
-        
-          <div className="flex items-center gap-2 text-sm text-muted-foreground">
-            <FileText size={16} />
-            <span>Under submission</span>
-          </div>
-        
-        </div>
 
         {/* ==================================================
             STUDIES
